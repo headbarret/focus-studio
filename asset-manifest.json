@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/focus-studio/static/css/main.6988fa4f.css",
+    "main.js": "/focus-studio/static/js/main.2a785727.js",
+    "index.html": "/focus-studio/index.html",
+    "main.6988fa4f.css.map": "/focus-studio/static/css/main.6988fa4f.css.map",
+    "main.2a785727.js.map": "/focus-studio/static/js/main.2a785727.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6988fa4f.css",
+    "static/js/main.2a785727.js"
+  ]
+}
